@@ -1,0 +1,14 @@
+First it is easy to understand hoe mac address is changed manually
+so for this we use tool macchanger
+you can see its details by running mac changer --help 
+macchanger -r is used to get random mac address
+-l you can see vendors
+-r for automatic mac assigning and -m to manuallay
+macchanger -m fc:e5:57:12:a1:a6 eth0 use this command and if you using wifi adaptor simply replace eth0 with wlan0
+now everyone can see only our entered mac address
+now just we have to add this process in our automation using python
+The code will be in pychorm we will write using subprocess
+I maded 3 code files in which one file :
+                                         Is to change MAC Address automatically.
+                                         Is to change MAC Address manually that we have to specify in code.
+                                         Is to take MAC Address from user and changed to user enter MAC Address
